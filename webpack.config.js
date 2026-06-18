@@ -8,6 +8,10 @@ module.exports = {
     path: path.resolve(__dirname, "dist"),
   },
   devtool: 'inline-source-map',
+  // to tell the dev server where to look for files:
+  devServer: {
+    static: './dist',
+  },
   resolve: {
     extensions: ['.jsx', '.js'],
   },
